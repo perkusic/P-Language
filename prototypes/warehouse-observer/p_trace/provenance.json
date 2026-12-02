@@ -1,0 +1,25 @@
+{
+  "student_repository": "https://github.com/MateusPincho/P-Language",
+  "student_commit": "166f6f28a2f716239ab59ca0b4195ef5b2f8bc57",
+  "instructor_commit": "094fb2cbaacdec616dd3c96af5df12f40b410d05",
+  "copied_at": "2026-11-30",
+  "model_files_sha256": {
+    "WarehouseFleet.pproj": "1a2997af37b38072210906d9b94f511b50f54d9e298dfb2e74f2fa78394b4016",
+    "PSpec/Cover.p": "57ef80adc575d339175683cb35525c0fc8fa1513435187c742a6cf09392451ea",
+    "PSpec/ExperimentMonitors.p": "9171aa0e212c4ee63a25177a084beb20ac4d5835a7b1dc931da681cd46712679",
+    "PSpec/Fairness.p": "9d66e956ad032184817f416c734d4e43803e8ccbc84c6d8b654df5dedfac4f6c",
+    "PSpec/Liveness.p": "3ac5f97153383aaf5699db8afd1d3e39f6d09c052e59bc12d26ab22c4e89ff2a",
+    "PSpec/NormMonitors.p": "daf87bffa140d7c502a2ca2c52266e43c967945f4965a692fc322144f5bc7af7",
+    "PSpec/Safety.p": "23dd75da03016b9baa71c9f2c2433e4850a63b5270c4bfbe4c26e24967b5a8b0",
+    "PSrc/AdaptationCoordinator.p": "6cd3abfd20a31bece4e8c88fe01d0f1d79e7364c72cff3c621c3d103d88c9aa5",
+    "PSrc/Clock.p": "d71d2495d51ce48f0cd3deaec0bf4c680a7f3bde10c3cc52420b17e82f72109f",
+    "PSrc/DirectionGuard.p": "c98ae421f54329edbe66888f68c1d65814fad75e22ba07f450e3e86287df3564",
+    "PSrc/Enums_Types_Events.p": "7a1482df7f93ee4303e1eddf75f892fa00d48d00ec6e2df448334c8f194b4f7a",
+    "PSrc/HumanPicker.p": "c8b4823f9cb312108e737ef09e73bf06975500a43bd5f0051599e71adcf80145",
+    "PSrc/ObligationManager.p": "b92515650c47270aac55733153db323d2c6fa1808091c508acbcc62e1f35c868",
+    "PSrc/Robot.p": "c6d2e9eacde8ac230d81d475e16eb19af2b767e010160072f4b76f35d15b35f3",
+    "PSrc/ZoneController.p": "f43342ed22a73fec56d336e72e7d0d5a08d61345a06117c265763d15a762f04c",
+    "PTst/TestDriver.p": "92e65f101c15cb707a3c4187037823d5028c21356f4d995e50b8d78c2938eb68",
+    "PTst/TestScript.p": "326670f9b32b88f67dc8804f5ee37b42bbf78cfc3a27477de1fdddeeed2d10f7"
+  }
+}

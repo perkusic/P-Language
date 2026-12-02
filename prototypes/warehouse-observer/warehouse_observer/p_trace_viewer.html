@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warehouse fleet — original P trace</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:1200px;margin:24px auto;padding:0 16px}canvas{width:100%;background:#eff3f7;border-radius:12px}button,select{font:inherit;padding:7px 14px;margin:4px}input{width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:#8882}code{overflow-wrap:anywhere}.notice{border-left:4px solid #3985d0;padding-left:14px}.error{color:#e25544}a{text-decoration:underline}</style>
+<h1 id="heading">Warehouse fleet: original P trace</h1><p id="origin"></p><p id="outcome"></p>
+<p class="notice">Decisions come from the students' P model. Play time and connecting motion are illustrative, not physical time or P ticks. This viewer never executes the separate Python demo controller.</p>
+<canvas id="scene" width="1200" height="530" aria-label="Three warehouse zones, two AGVs, bays and human position"></canvas>
+<div><button id="prev">Previous</button><button id="play">Play</button><button id="next">Next</button><label>Display speed <select id="speed"><option value="1200">Slow</option><option value="650" selected>Normal</option><option value="200">Fast</option></select></label></div>
+<input id="seek" aria-label="Source event position" type="range" min="0" value="0"><p id="status" aria-live="polite"></p>
+<pre id="event"></pre><p id="robotStatus"></p>
+<details><summary>Provenance and interpretation</summary><pre id="meta"></pre><p><a href="raw.trace.json">Original PChecker JSON</a> · <a href="timeline.json">Derived timeline</a> · <a href="checker.txt">Checker output</a></p></details>
+<script>
+const DATA=__TRACE_DATA__;
+const canvas=document.getElementById('scene'),ctx=canvas.getContext('2d'),frames=DATA.frames;
+let at=0,timer=null,last={};
+document.getElementById('heading').textContent=(DATA.metadata.testcase==='tcNaiveAdaptation'?'UNSAFE COUNTEREXAMPLE':DATA.metadata.testcase==='tcE3FairnessRegulation'?'FAIRNESS COUNTEREXAMPLE':'NORMAL EXECUTION')+' — original P trace';
+document.getElementById('outcome').textContent=DATA.metadata.result;
+document.getElementById('origin').textContent=DATA.metadata.testcase+' | student revision '+DATA.metadata.student_commit.slice(0,12)+' | P '+DATA.metadata.p_version;
+document.getElementById('meta').textContent=JSON.stringify(DATA.metadata,null,2);
+document.getElementById('seek').max=frames.length-1;
+function point(r,old){if(r.location==='station')return [r.place===0?-2.2:6.2,0];if(r.location==='zone'||r.location==='bay')return [r.place*2,r.location==='bay'?-1.3:0];return old;}
+function px(x){return 600+(x-2)*101;}function py(y){return 255-y*102;}
+function text(t,x,y,size=19,color='#172534'){ctx.fillStyle=color;ctx.font=size+'px system-ui';ctx.textAlign='center';ctx.fillText(t,x,y);}
+function box(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(x,y,w,h);}
+function render(){const f=frames[at],s=f.state;ctx.clearRect(0,0,1200,530);
+ for(let z=0;z<3;z++){let x=px(z*2);box(x-98,py(0)-50,196,100,z===1&&s.zoneVersions[z]===1?'#ee736a':z===1?'#70c998':'#7eb5e5');text('ZONE '+z+'  V'+(s.zoneVersions[z]+1),x,180);box(x-46,py(-1.3)-43,92,86,'#b695d3');text('BAY '+z,x,456);}
+ for(let station=0;station<2;station++){const x=px(station===0?-2.2:6.2);box(x-58,205,116,100,'#a2d3d2');text('STATION '+(station===0?'A':'B'),x,180);}
+ text('HUMAN ACCESS',px(2),50,17);ctx.strokeStyle='#687c87';ctx.setLineDash([8,5]);ctx.beginPath();ctx.moveTo(px(2),75);ctx.lineTo(px(2),200);ctx.stroke();ctx.setLineDash([]);
+ last={};for(let i=0;i<=at;i++)for(const [rid,r] of Object.entries(frames[i].state.robots)){const p=point(r,last[rid]);if(p)last[rid]=p;}
+ for(const [rid,r] of Object.entries(s.robots)){let p=last[rid]||[rid==='1'?-2.2:6.2,0],x=px(p[0]),y=py(p[1]);const shared=Object.entries(s.robots).some(([id,o])=>id!==rid&&o.location===r.location&&o.place===r.place&&r.location==='bay');if(shared)x+=rid==='1'?-22:22;box(x-21,y-17,42,34,rid==='1'?'#215bb7':'#df7419');box(x-23,y-18,6,9,'#14202d');box(x+17,y-18,6,9,'#14202d');box(x-23,y+9,6,9,'#14202d');box(x+17,y+9,6,9,'#14202d');box(x-12,y-11,24,14,'#c3945c');text('AGV '+rid+(r.location==='unlocated'?' ?':''),x,y+36,15);}
+ let hx=px(2),hy=py(s.human==='inside'?0:1.45);ctx.fillStyle='#edb67e';ctx.beginPath();ctx.arc(hx,hy-19,8,0,Math.PI*2);ctx.fill();box(hx-8,hy-10,16,23,'#edb124');box(hx-8,hy+13,6,16,'#263548');box(hx+2,hy+13,6,16,'#263548');text(s.human.toUpperCase(),hx+75,hy,14);
+ document.getElementById('seek').value=at;
+ document.getElementById('status').textContent='Event '+(at+1)+' / '+frames.length+' | raw record '+f.sourceIndex+' | manager tick '+s.tick+' | '+f.event;
+ document.getElementById('event').textContent=f.recordType+(f.monitorOnly?' (monitor observed before send completed)':'')+'\n'+f.log+'\n'+JSON.stringify(f.payload,null,2)+(s.assertion?'\nTRACE STOPS AT ASSERTION: '+s.assertion:'');
+ document.getElementById('event').className=s.assertion?'error':'';
+ document.getElementById('robotStatus').textContent=Object.entries(s.robots).map(([rid,r])=>'AGV '+rid+': '+r.status).join(' | ')+(at===frames.length-1?' | '+DATA.metadata.result:'');
+}
+function pause(){clearInterval(timer);timer=null;document.getElementById('play').textContent='Play';}
+document.getElementById('play').onclick=()=>{if(timer)return pause();if(at===frames.length-1)at=0;render();document.getElementById('play').textContent='Pause';timer=setInterval(()=>{if(at>=frames.length-1)return pause();at++;render();},Number(document.getElementById('speed').value));};
+document.getElementById('prev').onclick=()=>{pause();at=Math.max(0,at-1);render();};document.getElementById('next').onclick=()=>{pause();at=Math.min(frames.length-1,at+1);render();};document.getElementById('seek').oninput=e=>{pause();at=Number(e.target.value);render();};document.getElementById('speed').onchange=pause;render();
+</script></html>

@@ -1,0 +1,4 @@
+{"event": "CONFIG", "run": "fixture", "schema": 1, "seq": 1, "simTime": 0.0, "warehouse": "warehouse-A"}
+{"dueTick": 3, "event": "TASK_CREATED", "robotId": 1, "run": "fixture", "schema": 1, "seq": 2, "simTime": 1.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"event": "EXPIRED", "run": "fixture", "schema": 1, "seq": 3, "simTime": 2.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"event": "TICK", "run": "fixture", "schema": 1, "seq": 4, "simTime": 3.0, "tick": 5, "warehouse": "warehouse-A"}

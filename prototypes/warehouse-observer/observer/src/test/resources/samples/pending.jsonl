@@ -1,0 +1,2 @@
+{"event": "CONFIG", "run": "fixture", "schema": 1, "seq": 1, "simTime": 0.0, "warehouse": "warehouse-A"}
+{"dueTick": 30, "event": "TASK_CREATED", "robotId": 1, "run": "fixture", "schema": 1, "seq": 2, "simTime": 1.0, "taskId": 1, "warehouse": "warehouse-A"}

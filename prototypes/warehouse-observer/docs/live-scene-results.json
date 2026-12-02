@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "output": "C:\\Users\\Angel\\P-Language\\prototypes\\warehouse-observer\\artifacts\\live-scene-checks\\20261127-163423-5e91c05f",
+  "reference": {
+    "status": "complete",
+    "events": 82,
+    "counts": {
+      "assigned": 2,
+      "delivered": 1,
+      "sanctioned": 1,
+      "excused": 0,
+      "regulationCandidates": 1,
+      "trafficCandidates": 1,
+      "bothCandidates": 1,
+      "unclassifiedSanctions": 0
+    },
+    "violations": [],
+    "interpretation": "Fairness counts are candidates, not proof of causal blame."
+  },
+  "pobserve_exit_codes": {
+    "safety": 0,
+    "regulation": 1,
+    "traffic": 1
+  },
+  "human_present_at_tick": 11,
+  "scene_version": "SceneReadyV3AGV",
+  "rendering": "Native CoppeliaSim vision sensor",
+  "sources_sha256": {
+    "warehouse_observer/scene.py": "c8fa7948bdee67c429374cfffa10b6f8ad1428c5b4b5fa31d1b11ec62c8c2b1c",
+    "warehouse_observer/backends.py": "67814bd1e00be3bfc6431a3f604bbf066a7826fd4863f3e0b9e624612285b32e",
+    "warehouse_observer/controller.py": "808a13fdf8f11fc0b429b0aac713e1cf83f61558fb57d5b774baf8088dbc2ab1",
+    "warehouse_observer/__main__.py": "6d72ec70fc335f27763ae739aca17fc6b5d540c68b10a52c8e05bf30f9f0b5ed",
+    "tools/live_scene_check.py": "4a0aaa602f4ba890300c0f7b03af8f45207de5eec95cd48cddc90b1bfb23ba24"
+  },
+  "evidence_sha256": {
+    "docs/images/scene-overview.png": "9e3592333cd63b8477fda6c808093aacaed71aed378e0bd87a2c88deab17ea3b",
+    "docs/images/human-in-zone1.png": "b272aaf9d0665f020e7e943ee09239880a99453e447933ccb6f3270cf5560c99",
+    "docs/images/agv-detail.png": "cd85d215f0e1909e78fd816c02afb0b56cae3073c6e0eb149d791260a7cbaf02",
+    "scenes/warehouse-fleet.ttt": "d8cef0b0e16c6be43dfea810e15900a9317faafc682759e7420961f17b6532b7"
+  }
+}

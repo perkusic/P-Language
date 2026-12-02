@@ -1,0 +1,5 @@
+bugs:0
+schedules:1
+max_depth:204
+time_seconds:0.24
+memory_max_mb:0

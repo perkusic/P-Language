@@ -1,0 +1,2448 @@
+[
+  {
+    "type": "CreateMonitor",
+    "details": {
+      "log": "ZoneMutualExclusion was created.",
+      "payload": "null",
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 1
+      }
+    }
+  },
+  {
+    "type": "MonitorStateTransition",
+    "details": {
+      "log": "ZoneMutualExclusion enters state \u0027Monitoring\u0027.",
+      "state": "Monitoring",
+      "payload": "null",
+      "isEntry": true,
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 2
+      }
+    }
+  },
+  {
+    "type": "CreateMonitor",
+    "details": {
+      "log": "NoRobotWithHuman was created.",
+      "payload": "null",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 1
+      }
+    }
+  },
+  {
+    "type": "MonitorStateTransition",
+    "details": {
+      "log": "NoRobotWithHuman enters state \u0027Monitoring\u0027.",
+      "state": "Monitoring",
+      "payload": "null",
+      "isEntry": true,
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 2
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "TestNaiveAdaptation(1) was created by task \u0027338\u0027.",
+      "id": "TestNaiveAdaptation(1)",
+      "payload": "null",
+      "clock": {
+        "TestNaiveAdaptation(1)": 1
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "TestNaiveAdaptation(1) enters state \u0027Init\u0027.",
+      "id": "TestNaiveAdaptation(1)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "TestNaiveAdaptation(1)": 2
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "FleetScenario(2) was created by TestNaiveAdaptation(1).",
+      "id": "FleetScenario(2)",
+      "creatorName": "TestNaiveAdaptation(1)",
+      "creatorType": "TestNaiveAdaptation",
+      "payload": "null",
+      "clock": {
+        "FleetScenario(2)": 1
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "FleetScenario(2) enters state \u0027Init\u0027.",
+      "id": "FleetScenario(2)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "FleetScenario(2)": 2
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "ZoneController(3) was created by FleetScenario(2).",
+      "id": "ZoneController(3)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "ZoneController(3)": 1
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "ZoneController(4) was created by FleetScenario(2).",
+      "id": "ZoneController(4)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "ZoneController(4)": 1
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "ZoneController(5) was created by FleetScenario(2).",
+      "id": "ZoneController(5)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "ZoneController(5)": 1
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(5) enters state \u0027Init\u0027.",
+      "id": "ZoneController(5)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(5)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "ZoneController(5) is transitioning from state \u0027Init\u0027 to state \u0027Serving\u0027.",
+      "id": "ZoneController(5)",
+      "startState": "Init",
+      "endState": "Serving",
+      "payload": "null",
+      "clock": {
+        "ZoneController(5)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(5) exits state \u0027Init\u0027.",
+      "id": "ZoneController(5)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "ZoneController(5)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(5) enters state \u0027Serving\u0027.",
+      "id": "ZoneController(5)",
+      "state": "Serving",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(5)": 5
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "Robot(6) was created by FleetScenario(2).",
+      "id": "Robot(6)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "Robot(6)": 1
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) enters state \u0027Init\u0027.",
+      "id": "Robot(6)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(6)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(6) is transitioning from state \u0027Init\u0027 to state \u0027AtStation\u0027.",
+      "id": "Robot(6)",
+      "startState": "Init",
+      "endState": "AtStation",
+      "payload": "null",
+      "clock": {
+        "Robot(6)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) exits state \u0027Init\u0027.",
+      "id": "Robot(6)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(6)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) enters state \u0027AtStation\u0027.",
+      "id": "Robot(6)",
+      "state": "AtStation",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(6)": 5
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(4) enters state \u0027Init\u0027.",
+      "id": "ZoneController(4)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(4)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "ZoneController(4) is transitioning from state \u0027Init\u0027 to state \u0027Serving\u0027.",
+      "id": "ZoneController(4)",
+      "startState": "Init",
+      "endState": "Serving",
+      "payload": "null",
+      "clock": {
+        "ZoneController(4)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(4) exits state \u0027Init\u0027.",
+      "id": "ZoneController(4)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "ZoneController(4)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(4) enters state \u0027Serving\u0027.",
+      "id": "ZoneController(4)",
+      "state": "Serving",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(4)": 5
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(3) enters state \u0027Init\u0027.",
+      "id": "ZoneController(3)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(3)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "ZoneController(3) is transitioning from state \u0027Init\u0027 to state \u0027Serving\u0027.",
+      "id": "ZoneController(3)",
+      "startState": "Init",
+      "endState": "Serving",
+      "payload": "null",
+      "clock": {
+        "ZoneController(3)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(3) exits state \u0027Init\u0027.",
+      "id": "ZoneController(3)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "ZoneController(3)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ZoneController(3) enters state \u0027Serving\u0027.",
+      "id": "ZoneController(3)",
+      "state": "Serving",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ZoneController(3)": 5
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "Robot(7) was created by FleetScenario(2).",
+      "id": "Robot(7)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "Robot(7)": 1
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "ObligationManager(8) was created by FleetScenario(2).",
+      "id": "ObligationManager(8)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "ObligationManager(8)": 1
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "AdaptationCoordinator(9) was created by FleetScenario(2).",
+      "id": "AdaptationCoordinator(9)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "AdaptationCoordinator(9)": 1
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) enters state \u0027Init\u0027.",
+      "id": "Robot(7)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(7)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(7) is transitioning from state \u0027Init\u0027 to state \u0027AtStation\u0027.",
+      "id": "Robot(7)",
+      "startState": "Init",
+      "endState": "AtStation",
+      "payload": "null",
+      "clock": {
+        "Robot(7)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) exits state \u0027Init\u0027.",
+      "id": "Robot(7)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(7)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) enters state \u0027AtStation\u0027.",
+      "id": "Robot(7)",
+      "state": "AtStation",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(7)": 5
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ObligationManager(8) enters state \u0027Init\u0027.",
+      "id": "ObligationManager(8)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ObligationManager(8)": 2
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 in state \u0027Init\u0027 sent event \u0027eTaskAssigned with payload (\u003Ctask:\u003CtaskId:1, robotId:1, priority:4, deadline:15, origin:0, dest:1, \u003E, manager:ObligationManager(8), \u003E)\u0027 to \u0027Robot(6)\u0027.",
+      "event": "eTaskAssigned",
+      "state": "Init",
+      "payload": {
+        "task": {
+          "taskId": 1,
+          "robotId": 1,
+          "priority": 4,
+          "deadline": 15,
+          "origin": 0,
+          "dest": 1
+        },
+        "manager": "ObligationManager(8)"
+      },
+      "sender": "ObligationManager(8)",
+      "target": "Robot(6)",
+      "isTargetHalted": false,
+      "clock": {
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 dequeued event \u0027eTaskAssigned with payload (\u003Ctask:\u003CtaskId:1, robotId:1, priority:4, deadline:15, origin:0, dest:1, \u003E, manager:ObligationManager(8), \u003E)\u0027 in state \u0027AtStation\u0027.",
+      "id": "Robot(6)",
+      "event": "eTaskAssigned",
+      "state": "AtStation",
+      "payload": {
+        "task": {
+          "taskId": 1,
+          "robotId": 1,
+          "priority": 4,
+          "deadline": 15,
+          "origin": 0,
+          "dest": 1
+        },
+        "manager": "ObligationManager(8)"
+      },
+      "clock": {
+        "Robot(6)": 6,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(6) is transitioning from state \u0027AtStation\u0027 to state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "startState": "AtStation",
+      "endState": "Traveling",
+      "payload": "null",
+      "clock": {
+        "Robot(6)": 7,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) exits state \u0027AtStation\u0027.",
+      "id": "Robot(6)",
+      "state": "AtStation",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(6)": 8,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) enters state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(6)": 9,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 in state \u0027Traveling\u0027 sent event \u0027eRequestZone with payload (\u003Crobot:Robot(6), robotId:1, reqId:1, zone:0, priority:4, violations:0, \u003E)\u0027 to \u0027ZoneController(3)\u0027.",
+      "event": "eRequestZone",
+      "state": "Traveling",
+      "payload": {
+        "robot": "Robot(6)",
+        "robotId": 1,
+        "reqId": 1,
+        "zone": 0,
+        "priority": 4,
+        "violations": 0
+      },
+      "sender": "Robot(6)",
+      "target": "ZoneController(3)",
+      "isTargetHalted": false,
+      "clock": {
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 in state \u0027Init\u0027 sent event \u0027eTaskAssigned with payload (\u003Ctask:\u003CtaskId:2, robotId:2, priority:8, deadline:15, origin:1, dest:0, \u003E, manager:ObligationManager(8), \u003E)\u0027 to \u0027Robot(7)\u0027.",
+      "event": "eTaskAssigned",
+      "state": "Init",
+      "payload": {
+        "task": {
+          "taskId": 2,
+          "robotId": 2,
+          "priority": 8,
+          "deadline": 15,
+          "origin": 1,
+          "dest": 0
+        },
+        "manager": "ObligationManager(8)"
+      },
+      "sender": "ObligationManager(8)",
+      "target": "Robot(7)",
+      "isTargetHalted": false,
+      "clock": {
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "AdaptationCoordinator(9) enters state \u0027Init\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "AdaptationCoordinator(9)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "AdaptationCoordinator(9) is transitioning from state \u0027Init\u0027 to state \u0027NormalV1\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "startState": "Init",
+      "endState": "NormalV1",
+      "payload": "null",
+      "clock": {
+        "AdaptationCoordinator(9)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "AdaptationCoordinator(9) exits state \u0027Init\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "AdaptationCoordinator(9) enters state \u0027NormalV1\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "state": "NormalV1",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "AdaptationCoordinator(9)": 5
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "HumanPicker(10) was created by FleetScenario(2).",
+      "id": "HumanPicker(10)",
+      "creatorName": "FleetScenario(2)",
+      "creatorType": "FleetScenario",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 1
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ZoneController(3)\u0027 dequeued event \u0027eRequestZone with payload (\u003Crobot:Robot(6), robotId:1, reqId:1, zone:0, priority:4, violations:0, \u003E)\u0027 in state \u0027Serving\u0027.",
+      "id": "ZoneController(3)",
+      "event": "eRequestZone",
+      "state": "Serving",
+      "payload": {
+        "robot": "Robot(6)",
+        "robotId": 1,
+        "reqId": 1,
+        "zone": 0,
+        "priority": 4,
+        "violations": 0
+      },
+      "clock": {
+        "ZoneController(3)": 6,
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "CreateStateMachine",
+    "details": {
+      "log": "Clock(11) was created by ObligationManager(8).",
+      "id": "Clock(11)",
+      "creatorName": "ObligationManager(8)",
+      "creatorType": "ObligationManager",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 1
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "ObligationManager(8) is transitioning from state \u0027Init\u0027 to state \u0027Supervising\u0027.",
+      "id": "ObligationManager(8)",
+      "startState": "Init",
+      "endState": "Supervising",
+      "payload": "null",
+      "clock": {
+        "ObligationManager(8)": 5
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ObligationManager(8) exits state \u0027Init\u0027.",
+      "id": "ObligationManager(8)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "ObligationManager(8)": 6
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "ObligationManager(8) enters state \u0027Supervising\u0027.",
+      "id": "ObligationManager(8)",
+      "state": "Supervising",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "ObligationManager(8)": 7
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ZoneController(3)\u0027 in state \u0027Serving\u0027 sent event \u0027eGrant with payload (\u003Czone:0, reqId:1, \u003E)\u0027 to \u0027Robot(6)\u0027.",
+      "event": "eGrant",
+      "state": "Serving",
+      "payload": {
+        "zone": 0,
+        "reqId": 1
+      },
+      "sender": "ZoneController(3)",
+      "target": "Robot(6)",
+      "isTargetHalted": false,
+      "clock": {
+        "ZoneController(3)": 7,
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "ZoneController(3) announced event eZoneGranted with payload \u003Czone:0, robotId:1, reqId:1, priority:4, violations:0, occupantId:-1, locked:False, cause:0, \u003E.",
+      "id": "ZoneController(3)",
+      "event": "eZoneGranted",
+      "payload": {
+        "zone": 0,
+        "robotId": 1,
+        "reqId": 1,
+        "priority": 4,
+        "violations": 0,
+        "occupantId": -1,
+        "locked": false,
+        "cause": 0
+      },
+      "clock": {
+        "ZoneController(3)": 8,
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) enters state \u0027Init\u0027.",
+      "id": "Clock(11)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Clock(11)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Clock(11) is transitioning from state \u0027Init\u0027 to state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "startState": "Init",
+      "endState": "Ticking",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) exits state \u0027Init\u0027.",
+      "id": "Clock(11)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Clock(11)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) enters state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "state": "Ticking",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Clock(11)": 5
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Robot(7)\u0027 dequeued event \u0027eTaskAssigned with payload (\u003Ctask:\u003CtaskId:2, robotId:2, priority:8, deadline:15, origin:1, dest:0, \u003E, manager:ObligationManager(8), \u003E)\u0027 in state \u0027AtStation\u0027.",
+      "id": "Robot(7)",
+      "event": "eTaskAssigned",
+      "state": "AtStation",
+      "payload": {
+        "task": {
+          "taskId": 2,
+          "robotId": 2,
+          "priority": 8,
+          "deadline": 15,
+          "origin": 1,
+          "dest": 0
+        },
+        "manager": "ObligationManager(8)"
+      },
+      "clock": {
+        "Robot(7)": 6,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(7) is transitioning from state \u0027AtStation\u0027 to state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "startState": "AtStation",
+      "endState": "Traveling",
+      "payload": "null",
+      "clock": {
+        "Robot(7)": 7,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) exits state \u0027AtStation\u0027.",
+      "id": "Robot(7)",
+      "state": "AtStation",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(7)": 8,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) enters state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(7)": 9,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Init\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 2
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Init\u0027 to state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Init",
+      "endState": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 3
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Init\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Init",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 4
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 5
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 in state \u0027Idle\u0027 sent event \u0027eHumanStep\u0027 to \u0027HumanPicker(10)\u0027.",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "sender": "HumanPicker(10)",
+      "target": "HumanPicker(10)",
+      "isTargetHalted": false,
+      "clock": {
+        "HumanPicker(10)": 6
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 dequeued event \u0027eGrant with payload (\u003Czone:0, reqId:1, \u003E)\u0027 in state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "event": "eGrant",
+      "state": "Traveling",
+      "payload": {
+        "zone": 0,
+        "reqId": 1
+      },
+      "clock": {
+        "Robot(6)": 11,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "Robot(6) announced event eZoneEntered with payload \u003CrobotId:1, zone:0, \u003E.",
+      "id": "Robot(6)",
+      "event": "eZoneEntered",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "clock": {
+        "Robot(6)": 12,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "ZoneMutualExclusion is processing event \u0027eZoneEntered with payload (\u003CrobotId:1, zone:0, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "sender": "Robot(6)",
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 3,
+        "Robot(6)": 12,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "NoRobotWithHuman is processing event \u0027eZoneEntered with payload (\u003CrobotId:1, zone:0, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "sender": "Robot(6)",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 3,
+        "Robot(6)": 12,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(6) is transitioning from state \u0027Traveling\u0027 to state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "startState": "Traveling",
+      "endState": "Traveling",
+      "payload": "null",
+      "clock": {
+        "Robot(6)": 13,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) exits state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(6)": 14,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) enters state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(6)": 15,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 dequeued event \u0027eHumanStep\u0027 in state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 7
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Idle\u0027 to state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Idle",
+      "endState": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 8
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 9
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 10
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Robot(7)\u0027 in state \u0027Traveling\u0027 sent event \u0027eRequestZone with payload (\u003Crobot:Robot(7), robotId:2, reqId:1, zone:2, priority:8, violations:0, \u003E)\u0027 to \u0027ZoneController(5)\u0027.",
+      "event": "eRequestZone",
+      "state": "Traveling",
+      "payload": {
+        "robot": "Robot(7)",
+        "robotId": 2,
+        "reqId": 1,
+        "zone": 2,
+        "priority": 8,
+        "violations": 0
+      },
+      "sender": "Robot(7)",
+      "target": "ZoneController(5)",
+      "isTargetHalted": false,
+      "clock": {
+        "Robot(7)": 10,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 in state \u0027Traveling\u0027 sent event \u0027eRequestZone with payload (\u003Crobot:Robot(6), robotId:1, reqId:2, zone:1, priority:4, violations:0, \u003E)\u0027 to \u0027ZoneController(4)\u0027.",
+      "event": "eRequestZone",
+      "state": "Traveling",
+      "payload": {
+        "robot": "Robot(6)",
+        "robotId": 1,
+        "reqId": 2,
+        "zone": 1,
+        "priority": 4,
+        "violations": 0
+      },
+      "sender": "Robot(6)",
+      "target": "ZoneController(4)",
+      "isTargetHalted": false,
+      "clock": {
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 in state \u0027Idle\u0027 sent event \u0027eHumanStep\u0027 to \u0027HumanPicker(10)\u0027.",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "sender": "HumanPicker(10)",
+      "target": "HumanPicker(10)",
+      "isTargetHalted": false,
+      "clock": {
+        "HumanPicker(10)": 11
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 dequeued event \u0027eHumanStep\u0027 in state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 12
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Idle\u0027 to state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Idle",
+      "endState": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 13
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 14
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 15
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ZoneController(5)\u0027 dequeued event \u0027eRequestZone with payload (\u003Crobot:Robot(7), robotId:2, reqId:1, zone:2, priority:8, violations:0, \u003E)\u0027 in state \u0027Serving\u0027.",
+      "id": "ZoneController(5)",
+      "event": "eRequestZone",
+      "state": "Serving",
+      "payload": {
+        "robot": "Robot(7)",
+        "robotId": 2,
+        "reqId": 1,
+        "zone": 2,
+        "priority": 8,
+        "violations": 0
+      },
+      "clock": {
+        "ZoneController(5)": 6,
+        "Robot(7)": 10,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ZoneController(5)\u0027 in state \u0027Serving\u0027 sent event \u0027eGrant with payload (\u003Czone:2, reqId:1, \u003E)\u0027 to \u0027Robot(7)\u0027.",
+      "event": "eGrant",
+      "state": "Serving",
+      "payload": {
+        "zone": 2,
+        "reqId": 1
+      },
+      "sender": "ZoneController(5)",
+      "target": "Robot(7)",
+      "isTargetHalted": false,
+      "clock": {
+        "ZoneController(5)": 7,
+        "Robot(7)": 10,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "ZoneController(5) announced event eZoneGranted with payload \u003Czone:2, robotId:2, reqId:1, priority:8, violations:0, occupantId:-1, locked:False, cause:0, \u003E.",
+      "id": "ZoneController(5)",
+      "event": "eZoneGranted",
+      "payload": {
+        "zone": 2,
+        "robotId": 2,
+        "reqId": 1,
+        "priority": 8,
+        "violations": 0,
+        "occupantId": -1,
+        "locked": false,
+        "cause": 0
+      },
+      "clock": {
+        "ZoneController(5)": 8,
+        "Robot(7)": 10,
+        "ObligationManager(8)": 4
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Clock(11)\u0027 in state \u0027Ticking\u0027 sent event \u0027eTick with payload (1)\u0027 to \u0027ObligationManager(8)\u0027.",
+      "event": "eTick",
+      "state": "Ticking",
+      "payload": 1,
+      "sender": "Clock(11)",
+      "target": "ObligationManager(8)",
+      "isTargetHalted": false,
+      "clock": {
+        "Clock(11)": 6
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 in state \u0027Idle\u0027 sent event \u0027eHumanStep\u0027 to \u0027HumanPicker(10)\u0027.",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "sender": "HumanPicker(10)",
+      "target": "HumanPicker(10)",
+      "isTargetHalted": false,
+      "clock": {
+        "HumanPicker(10)": 16
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 dequeued event \u0027eTick with payload (1)\u0027 in state \u0027Supervising\u0027.",
+      "id": "ObligationManager(8)",
+      "event": "eTick",
+      "state": "Supervising",
+      "payload": 1,
+      "clock": {
+        "ObligationManager(8)": 8,
+        "Clock(11)": 6
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ZoneController(4)\u0027 dequeued event \u0027eRequestZone with payload (\u003Crobot:Robot(6), robotId:1, reqId:2, zone:1, priority:4, violations:0, \u003E)\u0027 in state \u0027Serving\u0027.",
+      "id": "ZoneController(4)",
+      "event": "eRequestZone",
+      "state": "Serving",
+      "payload": {
+        "robot": "Robot(6)",
+        "robotId": 1,
+        "reqId": 2,
+        "zone": 1,
+        "priority": 4,
+        "violations": 0
+      },
+      "clock": {
+        "ZoneController(4)": 6,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 in state \u0027Supervising\u0027 sent event \u0027eTickAck\u0027 to \u0027Clock(11)\u0027.",
+      "event": "eTickAck",
+      "state": "Supervising",
+      "payload": "null",
+      "sender": "ObligationManager(8)",
+      "target": "Clock(11)",
+      "isTargetHalted": false,
+      "clock": {
+        "ObligationManager(8)": 9,
+        "Clock(11)": 6
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Clock(11)\u0027 dequeued event \u0027eTickAck\u0027 in state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "event": "eTickAck",
+      "state": "Ticking",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 7,
+        "ObligationManager(8)": 9
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Clock(11) is transitioning from state \u0027Ticking\u0027 to state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "startState": "Ticking",
+      "endState": "Ticking",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 8,
+        "ObligationManager(8)": 9
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) exits state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "state": "Ticking",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Clock(11)": 9,
+        "ObligationManager(8)": 9
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) enters state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "state": "Ticking",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Clock(11)": 10,
+        "ObligationManager(8)": 9
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Robot(7)\u0027 dequeued event \u0027eGrant with payload (\u003Czone:2, reqId:1, \u003E)\u0027 in state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "event": "eGrant",
+      "state": "Traveling",
+      "payload": {
+        "zone": 2,
+        "reqId": 1
+      },
+      "clock": {
+        "Robot(7)": 11,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "Robot(7) announced event eZoneEntered with payload \u003CrobotId:2, zone:2, \u003E.",
+      "id": "Robot(7)",
+      "event": "eZoneEntered",
+      "payload": {
+        "robotId": 2,
+        "zone": 2
+      },
+      "clock": {
+        "Robot(7)": 12,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "ZoneMutualExclusion is processing event \u0027eZoneEntered with payload (\u003CrobotId:2, zone:2, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 2,
+        "zone": 2
+      },
+      "sender": "Robot(7)",
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 4,
+        "Robot(6)": 12,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "NoRobotWithHuman is processing event \u0027eZoneEntered with payload (\u003CrobotId:2, zone:2, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 2,
+        "zone": 2
+      },
+      "sender": "Robot(7)",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 4,
+        "Robot(6)": 12,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(7) is transitioning from state \u0027Traveling\u0027 to state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "startState": "Traveling",
+      "endState": "Traveling",
+      "payload": "null",
+      "clock": {
+        "Robot(7)": 13,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) exits state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(7)": 14,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(7) enters state \u0027Traveling\u0027.",
+      "id": "Robot(7)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(7)": 15,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ZoneController(4)\u0027 in state \u0027Serving\u0027 sent event \u0027eGrant with payload (\u003Czone:1, reqId:2, \u003E)\u0027 to \u0027Robot(6)\u0027.",
+      "event": "eGrant",
+      "state": "Serving",
+      "payload": {
+        "zone": 1,
+        "reqId": 2
+      },
+      "sender": "ZoneController(4)",
+      "target": "Robot(6)",
+      "isTargetHalted": false,
+      "clock": {
+        "ZoneController(4)": 7,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "ZoneController(4) announced event eZoneGranted with payload \u003Czone:1, robotId:1, reqId:2, priority:4, violations:0, occupantId:-1, locked:False, cause:0, \u003E.",
+      "id": "ZoneController(4)",
+      "event": "eZoneGranted",
+      "payload": {
+        "zone": 1,
+        "robotId": 1,
+        "reqId": 2,
+        "priority": 4,
+        "violations": 0,
+        "occupantId": -1,
+        "locked": false,
+        "cause": 0
+      },
+      "clock": {
+        "ZoneController(4)": 8,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 dequeued event \u0027eHumanStep\u0027 in state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 17
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Idle\u0027 to state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Idle",
+      "endState": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 18
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 19
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 20
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 in state \u0027Idle\u0027 sent event \u0027eHumanStep\u0027 to \u0027HumanPicker(10)\u0027.",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "sender": "HumanPicker(10)",
+      "target": "HumanPicker(10)",
+      "isTargetHalted": false,
+      "clock": {
+        "HumanPicker(10)": 21
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 dequeued event \u0027eHumanStep\u0027 in state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanStep",
+      "state": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 22
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Idle\u0027 to state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Idle",
+      "endState": "Idle",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 23
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 24
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 25
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 in state \u0027Idle\u0027 sent event \u0027eHumanRequest with payload (HumanPicker(10))\u0027 to \u0027AdaptationCoordinator(9)\u0027.",
+      "event": "eHumanRequest",
+      "state": "Idle",
+      "payload": "HumanPicker(10)",
+      "sender": "HumanPicker(10)",
+      "target": "AdaptationCoordinator(9)",
+      "isTargetHalted": false,
+      "clock": {
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "HumanPicker(10) is transitioning from state \u0027Idle\u0027 to state \u0027WaitingAccess\u0027.",
+      "id": "HumanPicker(10)",
+      "startState": "Idle",
+      "endState": "WaitingAccess",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 27
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) exits state \u0027Idle\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "Idle",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "HumanPicker(10)": 28
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "HumanPicker(10) enters state \u0027WaitingAccess\u0027.",
+      "id": "HumanPicker(10)",
+      "state": "WaitingAccess",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "HumanPicker(10)": 29
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027AdaptationCoordinator(9)\u0027 dequeued event \u0027eHumanRequest with payload (HumanPicker(10))\u0027 in state \u0027NormalV1\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "event": "eHumanRequest",
+      "state": "NormalV1",
+      "payload": "HumanPicker(10)",
+      "clock": {
+        "AdaptationCoordinator(9)": 6,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Clock(11)\u0027 in state \u0027Ticking\u0027 sent event \u0027eTick with payload (2)\u0027 to \u0027ObligationManager(8)\u0027.",
+      "event": "eTick",
+      "state": "Ticking",
+      "payload": 2,
+      "sender": "Clock(11)",
+      "target": "ObligationManager(8)",
+      "isTargetHalted": false,
+      "clock": {
+        "Clock(11)": 11,
+        "ObligationManager(8)": 9
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027AdaptationCoordinator(9)\u0027 in state \u0027NormalV1\u0027 sent event \u0027eNormChange with payload (\u003Cversion:1, coord:AdaptationCoordinator(9), \u003E)\u0027 to \u0027ZoneController(3)\u0027.",
+      "event": "eNormChange",
+      "state": "NormalV1",
+      "payload": {
+        "version": 1,
+        "coord": "AdaptationCoordinator(9)"
+      },
+      "sender": "AdaptationCoordinator(9)",
+      "target": "ZoneController(3)",
+      "isTargetHalted": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 7,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027AdaptationCoordinator(9)\u0027 in state \u0027NormalV1\u0027 sent event \u0027eNormChange with payload (\u003Cversion:1, coord:AdaptationCoordinator(9), \u003E)\u0027 to \u0027ZoneController(4)\u0027.",
+      "event": "eNormChange",
+      "state": "NormalV1",
+      "payload": {
+        "version": 1,
+        "coord": "AdaptationCoordinator(9)"
+      },
+      "sender": "AdaptationCoordinator(9)",
+      "target": "ZoneController(4)",
+      "isTargetHalted": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 8,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Robot(7)\u0027 in state \u0027Traveling\u0027 sent event \u0027eRequestZone with payload (\u003Crobot:Robot(7), robotId:2, reqId:2, zone:1, priority:8, violations:0, \u003E)\u0027 to \u0027ZoneController(4)\u0027.",
+      "event": "eRequestZone",
+      "state": "Traveling",
+      "payload": {
+        "robot": "Robot(7)",
+        "robotId": 2,
+        "reqId": 2,
+        "zone": 1,
+        "priority": 8,
+        "violations": 0
+      },
+      "sender": "Robot(7)",
+      "target": "ZoneController(4)",
+      "isTargetHalted": false,
+      "clock": {
+        "Robot(7)": 16,
+        "ObligationManager(8)": 4,
+        "ZoneController(5)": 7
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 dequeued event \u0027eGrant with payload (\u003Czone:1, reqId:2, \u003E)\u0027 in state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "event": "eGrant",
+      "state": "Traveling",
+      "payload": {
+        "zone": 1,
+        "reqId": 2
+      },
+      "clock": {
+        "Robot(6)": 17,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "Robot(6) announced event eZoneLeft with payload \u003CrobotId:1, zone:0, \u003E.",
+      "id": "Robot(6)",
+      "event": "eZoneLeft",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "clock": {
+        "Robot(6)": 18,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "ZoneMutualExclusion is processing event \u0027eZoneLeft with payload (\u003CrobotId:1, zone:0, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneLeft",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "sender": "Robot(6)",
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 5,
+        "Robot(6)": 18,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "NoRobotWithHuman is processing event \u0027eZoneLeft with payload (\u003CrobotId:1, zone:0, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneLeft",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 0
+      },
+      "sender": "Robot(6)",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 5,
+        "Robot(6)": 18,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ZoneController(3)\u0027 dequeued event \u0027eNormChange with payload (\u003Cversion:1, coord:AdaptationCoordinator(9), \u003E)\u0027 in state \u0027Serving\u0027.",
+      "id": "ZoneController(3)",
+      "event": "eNormChange",
+      "state": "Serving",
+      "payload": {
+        "version": 1,
+        "coord": "AdaptationCoordinator(9)"
+      },
+      "clock": {
+        "ZoneController(3)": 9,
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3,
+        "AdaptationCoordinator(9)": 7,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 dequeued event \u0027eTick with payload (2)\u0027 in state \u0027Supervising\u0027.",
+      "id": "ObligationManager(8)",
+      "event": "eTick",
+      "state": "Supervising",
+      "payload": 2,
+      "clock": {
+        "ObligationManager(8)": 10,
+        "Clock(11)": 11
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027ZoneController(4)\u0027 dequeued event \u0027eNormChange with payload (\u003Cversion:1, coord:AdaptationCoordinator(9), \u003E)\u0027 in state \u0027Serving\u0027.",
+      "id": "ZoneController(4)",
+      "event": "eNormChange",
+      "state": "Serving",
+      "payload": {
+        "version": 1,
+        "coord": "AdaptationCoordinator(9)"
+      },
+      "clock": {
+        "ZoneController(4)": 9,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "AdaptationCoordinator(9)": 8,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027AdaptationCoordinator(9)\u0027 in state \u0027NormalV1\u0027 sent event \u0027eNormChange with payload (\u003Cversion:1, coord:AdaptationCoordinator(9), \u003E)\u0027 to \u0027ZoneController(5)\u0027.",
+      "event": "eNormChange",
+      "state": "NormalV1",
+      "payload": {
+        "version": 1,
+        "coord": "AdaptationCoordinator(9)"
+      },
+      "sender": "AdaptationCoordinator(9)",
+      "target": "ZoneController(5)",
+      "isTargetHalted": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 9,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ZoneController(3)\u0027 in state \u0027Serving\u0027 sent event \u0027eNormChangeAck with payload (\u003Czone:0, version:1, \u003E)\u0027 to \u0027AdaptationCoordinator(9)\u0027.",
+      "event": "eNormChangeAck",
+      "state": "Serving",
+      "payload": {
+        "zone": 0,
+        "version": 1
+      },
+      "sender": "ZoneController(3)",
+      "target": "AdaptationCoordinator(9)",
+      "isTargetHalted": false,
+      "clock": {
+        "ZoneController(3)": 10,
+        "Robot(6)": 10,
+        "ObligationManager(8)": 3,
+        "AdaptationCoordinator(9)": 7,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ObligationManager(8)\u0027 in state \u0027Supervising\u0027 sent event \u0027eTickAck\u0027 to \u0027Clock(11)\u0027.",
+      "event": "eTickAck",
+      "state": "Supervising",
+      "payload": "null",
+      "sender": "ObligationManager(8)",
+      "target": "Clock(11)",
+      "isTargetHalted": false,
+      "clock": {
+        "ObligationManager(8)": 11,
+        "Clock(11)": 11
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027Clock(11)\u0027 dequeued event \u0027eTickAck\u0027 in state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "event": "eTickAck",
+      "state": "Ticking",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 12,
+        "ObligationManager(8)": 11
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Clock(11) is transitioning from state \u0027Ticking\u0027 to state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "startState": "Ticking",
+      "endState": "Ticking",
+      "payload": "null",
+      "clock": {
+        "Clock(11)": 13,
+        "ObligationManager(8)": 11
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) exits state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "state": "Ticking",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Clock(11)": 14,
+        "ObligationManager(8)": 11
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Clock(11) enters state \u0027Ticking\u0027.",
+      "id": "Clock(11)",
+      "state": "Ticking",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Clock(11)": 15,
+        "ObligationManager(8)": 11
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027Robot(6)\u0027 in state \u0027Traveling\u0027 sent event \u0027eRelease with payload (\u003CrobotId:1, reqId:1, zone:0, \u003E)\u0027 to \u0027ZoneController(3)\u0027.",
+      "event": "eRelease",
+      "state": "Traveling",
+      "payload": {
+        "robotId": 1,
+        "reqId": 1,
+        "zone": 0
+      },
+      "sender": "Robot(6)",
+      "target": "ZoneController(3)",
+      "isTargetHalted": false,
+      "clock": {
+        "Robot(6)": 19,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "Robot(6) announced event eZoneEntered with payload \u003CrobotId:1, zone:1, \u003E.",
+      "id": "Robot(6)",
+      "event": "eZoneEntered",
+      "payload": {
+        "robotId": 1,
+        "zone": 1
+      },
+      "clock": {
+        "Robot(6)": 20,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "ZoneMutualExclusion is processing event \u0027eZoneEntered with payload (\u003CrobotId:1, zone:1, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 1
+      },
+      "sender": "Robot(6)",
+      "monitor": "ZoneMutualExclusion",
+      "clock": {
+        "ZoneMutualExclusion": 6,
+        "Robot(6)": 20,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "NoRobotWithHuman is processing event \u0027eZoneEntered with payload (\u003CrobotId:1, zone:1, \u003E)\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eZoneEntered",
+      "state": "Monitoring",
+      "payload": {
+        "robotId": 1,
+        "zone": 1
+      },
+      "sender": "Robot(6)",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 6,
+        "Robot(6)": 20,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "Robot(6) is transitioning from state \u0027Traveling\u0027 to state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "startState": "Traveling",
+      "endState": "Traveling",
+      "payload": "null",
+      "clock": {
+        "Robot(6)": 21,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) exits state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "Robot(6)": 22,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "Robot(6) enters state \u0027Traveling\u0027.",
+      "id": "Robot(6)",
+      "state": "Traveling",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "Robot(6)": 23,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "ZoneController(4)": 7
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027AdaptationCoordinator(9)\u0027 in state \u0027NormalV1\u0027 sent event \u0027eHumanAccessGranted\u0027 to \u0027HumanPicker(10)\u0027.",
+      "event": "eHumanAccessGranted",
+      "state": "NormalV1",
+      "payload": "null",
+      "sender": "AdaptationCoordinator(9)",
+      "target": "HumanPicker(10)",
+      "isTargetHalted": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 10,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "GotoState",
+    "details": {
+      "log": "AdaptationCoordinator(9) is transitioning from state \u0027NormalV1\u0027 to state \u0027SwitchingToV2\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "startState": "NormalV1",
+      "endState": "SwitchingToV2",
+      "payload": "null",
+      "clock": {
+        "AdaptationCoordinator(9)": 11,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "AdaptationCoordinator(9) exits state \u0027NormalV1\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "state": "NormalV1",
+      "payload": "null",
+      "isEntry": false,
+      "clock": {
+        "AdaptationCoordinator(9)": 12,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "StateTransition",
+    "details": {
+      "log": "AdaptationCoordinator(9) enters state \u0027SwitchingToV2\u0027.",
+      "id": "AdaptationCoordinator(9)",
+      "state": "SwitchingToV2",
+      "payload": "null",
+      "isEntry": true,
+      "clock": {
+        "AdaptationCoordinator(9)": 13,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "SendEvent",
+    "details": {
+      "log": "\u0027ZoneController(4)\u0027 in state \u0027Serving\u0027 sent event \u0027ePreempt with payload (\u003Czone:1, reqId:2, \u003E)\u0027 to \u0027Robot(6)\u0027.",
+      "event": "ePreempt",
+      "state": "Serving",
+      "payload": {
+        "zone": 1,
+        "reqId": 2
+      },
+      "sender": "ZoneController(4)",
+      "target": "Robot(6)",
+      "isTargetHalted": false,
+      "clock": {
+        "ZoneController(4)": 10,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "AdaptationCoordinator(9)": 8,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "ZoneController(4) announced event ePreemptIssued with payload \u003Czone:1, robotId:1, reqId:2, cause:3, \u003E.",
+      "id": "ZoneController(4)",
+      "event": "ePreemptIssued",
+      "payload": {
+        "zone": 1,
+        "robotId": 1,
+        "reqId": 2,
+        "cause": 3
+      },
+      "clock": {
+        "ZoneController(4)": 11,
+        "Robot(6)": 16,
+        "ObligationManager(8)": 3,
+        "ZoneController(3)": 7,
+        "AdaptationCoordinator(9)": 8,
+        "HumanPicker(10)": 26
+      }
+    }
+  },
+  {
+    "type": "DequeueEvent",
+    "details": {
+      "log": "\u0027HumanPicker(10)\u0027 dequeued event \u0027eHumanAccessGranted\u0027 in state \u0027WaitingAccess\u0027.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanAccessGranted",
+      "state": "WaitingAccess",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 30,
+        "AdaptationCoordinator(9)": 10
+      }
+    }
+  },
+  {
+    "type": "Announce",
+    "details": {
+      "log": "HumanPicker(10) announced event eHumanEnter.",
+      "id": "HumanPicker(10)",
+      "event": "eHumanEnter",
+      "payload": "null",
+      "clock": {
+        "HumanPicker(10)": 31,
+        "AdaptationCoordinator(9)": 10
+      }
+    }
+  },
+  {
+    "type": "MonitorProcessEvent",
+    "details": {
+      "log": "NoRobotWithHuman is processing event \u0027eHumanEnter\u0027 in state \u0027Monitoring\u0027.",
+      "event": "eHumanEnter",
+      "state": "Monitoring",
+      "payload": "null",
+      "sender": "HumanPicker(10)",
+      "monitor": "NoRobotWithHuman",
+      "clock": {
+        "NoRobotWithHuman": 7,
+        "Robot(6)": 20,
+        "ObligationManager(8)": 4,
+        "ZoneController(3)": 7,
+        "Robot(7)": 12,
+        "ZoneController(5)": 7,
+        "ZoneController(4)": 7,
+        "HumanPicker(10)": 31,
+        "AdaptationCoordinator(9)": 10
+      }
+    }
+  },
+  {
+    "type": "AssertionFailure",
+    "details": {
+      "log": "Assertion Failed: PSpec\\Safety.p:43:7 N6 violated: the human entered zone 1 while robots (\u003C1\u003E) are inside",
+      "error": "Assertion Failed: PSpec\\Safety.p:43:7 N6 violated: the human entered zone 1 while robots (\u003C1\u003E) are inside",
+      "payload": "null"
+    }
+  },
+  {
+    "type": "StrategyDescription",
+    "details": {
+      "log": "Found bug using \u0027random\u0027 strategy.",
+      "payload": "null",
+      "strategy": "random",
+      "strategyDescription": "random[seed \u00271\u0027]"
+    }
+  }
+]

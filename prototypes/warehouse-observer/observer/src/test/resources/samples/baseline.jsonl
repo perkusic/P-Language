@@ -1,0 +1,82 @@
+{"bayCapacity": 1, "dt": 0.05, "event": "CONFIG", "model": "kinematic-boxes-v1", "policy": "baseline", "run": "baseline", "schema": 1, "seq": 1, "simTime": 0.0, "speed": 1.0, "warehouse": "warehouse-A", "zones": 3}
+{"assignedTick": 0, "dueTick": 13, "event": "TASK_CREATED", "priority": 4, "robotId": 1, "run": "baseline", "schema": 1, "seq": 2, "simTime": 0.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"assignedTick": 0, "dueTick": 25, "event": "TASK_CREATED", "priority": 8, "robotId": 2, "run": "baseline", "schema": 1, "seq": 3, "simTime": 0.0, "taskId": 2, "warehouse": "warehouse-A"}
+{"event": "REQUEST", "infractions": 0, "priority": 4, "reqId": 1, "robotId": 1, "run": "baseline", "schema": 1, "seq": 4, "simTime": 0.0, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"event": "REQUEST", "infractions": 0, "priority": 8, "reqId": 1, "robotId": 2, "run": "baseline", "schema": 1, "seq": 5, "simTime": 0.0, "taskId": 2, "warehouse": "warehouse-A", "zone": 2}
+{"event": "GRANT", "priority": 4, "reqId": 1, "robotId": 1, "run": "baseline", "schema": 1, "seq": 6, "simTime": 0.0, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"event": "GRANT", "priority": 8, "reqId": 1, "robotId": 2, "run": "baseline", "schema": 1, "seq": 7, "simTime": 0.0, "taskId": 2, "warehouse": "warehouse-A", "zone": 2}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 8, "simTime": 1.0, "tick": 1, "warehouse": "warehouse-A"}
+{"event": "ZONE_ENTERED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 9, "simTime": 1.05, "warehouse": "warehouse-A", "zone": 0}
+{"event": "ZONE_ENTERED", "robotId": 2, "run": "baseline", "schema": 1, "seq": 10, "simTime": 1.05, "warehouse": "warehouse-A", "zone": 2}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 11, "simTime": 2.0, "tick": 2, "warehouse": "warehouse-A"}
+{"event": "REQUEST", "infractions": 0, "priority": 4, "reqId": 2, "robotId": 1, "run": "baseline", "schema": 1, "seq": 12, "simTime": 2.2, "taskId": 1, "warehouse": "warehouse-A", "zone": 1}
+{"event": "REQUEST", "infractions": 0, "priority": 8, "reqId": 2, "robotId": 2, "run": "baseline", "schema": 1, "seq": 13, "simTime": 2.2, "taskId": 2, "warehouse": "warehouse-A", "zone": 1}
+{"event": "GRANT", "priority": 8, "reqId": 2, "robotId": 2, "run": "baseline", "schema": 1, "seq": 14, "simTime": 2.2, "taskId": 2, "warehouse": "warehouse-A", "zone": 1}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 15, "simTime": 3.0, "tick": 3, "warehouse": "warehouse-A"}
+{"event": "ZONE_ENTERED", "robotId": 2, "run": "baseline", "schema": 1, "seq": 16, "simTime": 3.05, "warehouse": "warehouse-A", "zone": 1}
+{"event": "ZONE_LEFT", "robotId": 2, "run": "baseline", "schema": 1, "seq": 17, "simTime": 3.4, "warehouse": "warehouse-A", "zone": 2}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 18, "simTime": 4.0, "tick": 4, "warehouse": "warehouse-A"}
+{"event": "RELEASE", "robotId": 2, "run": "baseline", "schema": 1, "seq": 19, "simTime": 4.2, "warehouse": "warehouse-A", "zone": 2}
+{"event": "REQUEST", "infractions": 0, "priority": 8, "reqId": 3, "robotId": 2, "run": "baseline", "schema": 1, "seq": 20, "simTime": 4.2, "taskId": 2, "warehouse": "warehouse-A", "zone": 0}
+{"cause": "OCCUPIED", "event": "DELAY", "reqId": 3, "robotId": 2, "run": "baseline", "schema": 1, "seq": 21, "simTime": 4.2, "taskId": 2, "warehouse": "warehouse-A", "zone": 0}
+{"cause": "OUTRANKED", "event": "DELAY", "reqId": 2, "robotId": 1, "run": "baseline", "schema": 1, "seq": 22, "simTime": 4.2, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"cause": "OUTRANKED", "event": "PREEMPT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 23, "simTime": 4.2, "warehouse": "warehouse-A", "zone": 0}
+{"event": "BAY_ENTERED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 24, "simTime": 4.9, "warehouse": "warehouse-A", "zone": 0}
+{"event": "ZONE_LEFT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 25, "simTime": 4.95, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 26, "simTime": 5.0, "tick": 5, "warehouse": "warehouse-A"}
+{"event": "RELEASE", "robotId": 1, "run": "baseline", "schema": 1, "seq": 27, "simTime": 5.55, "warehouse": "warehouse-A", "zone": 0}
+{"event": "REQUEST", "infractions": 0, "priority": 4, "reqId": 3, "robotId": 1, "run": "baseline", "schema": 1, "seq": 28, "simTime": 5.55, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"event": "GRANT", "priority": 8, "reqId": 3, "robotId": 2, "run": "baseline", "schema": 1, "seq": 29, "simTime": 5.55, "taskId": 2, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 30, "simTime": 6.0, "tick": 6, "warehouse": "warehouse-A"}
+{"adaptationId": 1, "event": "ADAPT_START", "run": "baseline", "schema": 1, "seq": 31, "simTime": 6.0, "tick": 6, "warehouse": "warehouse-A"}
+{"adaptationId": 1, "event": "PREPARE", "run": "baseline", "schema": 1, "seq": 32, "simTime": 6.0, "warehouse": "warehouse-A", "zone": 1}
+{"adaptationId": 1, "event": "ACK", "run": "baseline", "schema": 1, "seq": 33, "simTime": 6.0, "warehouse": "warehouse-A", "zone": 0}
+{"adaptationId": 1, "event": "ACK", "run": "baseline", "schema": 1, "seq": 34, "simTime": 6.0, "warehouse": "warehouse-A", "zone": 2}
+{"cause": "EVACUATED", "event": "DELAY", "reqId": 3, "robotId": 2, "run": "baseline", "schema": 1, "seq": 35, "simTime": 6.0, "taskId": 2, "warehouse": "warehouse-A", "zone": 1}
+{"cause": "EVACUATED", "event": "PREEMPT", "robotId": 2, "run": "baseline", "schema": 1, "seq": 36, "simTime": 6.0, "warehouse": "warehouse-A", "zone": 1}
+{"event": "ZONE_ENTERED", "robotId": 2, "run": "baseline", "schema": 1, "seq": 37, "simTime": 6.4, "warehouse": "warehouse-A", "zone": 0}
+{"event": "ZONE_LEFT", "robotId": 2, "run": "baseline", "schema": 1, "seq": 38, "simTime": 6.75, "warehouse": "warehouse-A", "zone": 1}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 39, "simTime": 7.0, "tick": 7, "warehouse": "warehouse-A"}
+{"event": "RELEASE", "robotId": 2, "run": "baseline", "schema": 1, "seq": 40, "simTime": 7.55, "warehouse": "warehouse-A", "zone": 1}
+{"adaptationId": 1, "event": "ACK", "run": "baseline", "schema": 1, "seq": 41, "simTime": 7.55, "warehouse": "warehouse-A", "zone": 1}
+{"adaptationId": 1, "closed": true, "event": "NORM_COMMITTED", "run": "baseline", "schema": 1, "seq": 42, "simTime": 7.55, "warehouse": "warehouse-A"}
+{"adaptationId": 1, "event": "ADAPT_END", "run": "baseline", "schema": 1, "seq": 43, "simTime": 7.55, "warehouse": "warehouse-A"}
+{"event": "HUMAN_AUTHORIZED", "run": "baseline", "schema": 1, "seq": 44, "simTime": 7.55, "unsafe": false, "warehouse": "warehouse-A"}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 45, "simTime": 8.0, "tick": 8, "warehouse": "warehouse-A"}
+{"event": "ZONE_LEFT", "robotId": 2, "run": "baseline", "schema": 1, "seq": 46, "simTime": 8.75, "warehouse": "warehouse-A", "zone": 0}
+{"event": "HUMAN_ENTERED", "run": "baseline", "schema": 1, "seq": 47, "simTime": 8.95, "warehouse": "warehouse-A", "zone": 1}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 48, "simTime": 9.0, "tick": 9, "warehouse": "warehouse-A"}
+{"event": "RELEASE", "robotId": 2, "run": "baseline", "schema": 1, "seq": 49, "simTime": 9.75, "warehouse": "warehouse-A", "zone": 0}
+{"event": "DELIVERED", "robotId": 2, "run": "baseline", "schema": 1, "seq": 50, "simTime": 9.75, "taskId": 2, "warehouse": "warehouse-A"}
+{"event": "GRANT", "priority": 4, "reqId": 3, "robotId": 1, "run": "baseline", "schema": 1, "seq": 51, "simTime": 9.75, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 52, "simTime": 10.0, "tick": 10, "warehouse": "warehouse-A"}
+{"event": "ZONE_ENTERED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 53, "simTime": 10.4, "warehouse": "warehouse-A", "zone": 0}
+{"event": "BAY_LEFT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 54, "simTime": 10.45, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 55, "simTime": 11.0, "tick": 11, "warehouse": "warehouse-A"}
+{"event": "REQUEST", "infractions": 0, "priority": 4, "reqId": 4, "robotId": 1, "run": "baseline", "schema": 1, "seq": 56, "simTime": 11.05, "taskId": 1, "warehouse": "warehouse-A", "zone": 1}
+{"cause": "CLOSED", "event": "DELAY", "reqId": 4, "robotId": 1, "run": "baseline", "schema": 1, "seq": 57, "simTime": 11.05, "taskId": 1, "warehouse": "warehouse-A", "zone": 1}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 58, "simTime": 12.0, "tick": 12, "warehouse": "warehouse-A"}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 59, "simTime": 13.0, "tick": 13, "warehouse": "warehouse-A"}
+{"event": "EXPIRED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 60, "simTime": 13.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"cooldown": 2, "event": "SANCTION", "infractions": 1, "robotId": 1, "run": "baseline", "schema": 1, "seq": 61, "simTime": 13.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"event": "ABANDON", "robotId": 1, "run": "baseline", "schema": 1, "seq": 62, "simTime": 13.0, "taskId": 1, "warehouse": "warehouse-A"}
+{"event": "BAY_ENTERED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 63, "simTime": 13.65, "warehouse": "warehouse-A", "zone": 0}
+{"event": "ZONE_LEFT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 64, "simTime": 13.7, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 65, "simTime": 14.0, "tick": 14, "warehouse": "warehouse-A"}
+{"event": "HUMAN_LEFT", "run": "baseline", "schema": 1, "seq": 66, "simTime": 14.2, "warehouse": "warehouse-A", "zone": 1}
+{"event": "RELEASE", "robotId": 1, "run": "baseline", "schema": 1, "seq": 67, "simTime": 14.3, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 68, "simTime": 15.0, "tick": 15, "warehouse": "warehouse-A"}
+{"event": "REQUEST", "infractions": 1, "priority": 0, "reqId": 5, "robotId": 1, "run": "baseline", "schema": 1, "seq": 69, "simTime": 15.0, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"event": "GRANT", "priority": 0, "reqId": 5, "robotId": 1, "run": "baseline", "schema": 1, "seq": 70, "simTime": 15.0, "taskId": 1, "warehouse": "warehouse-A", "zone": 0}
+{"adaptationId": 2, "event": "ADAPT_START", "run": "baseline", "schema": 1, "seq": 71, "simTime": 15.5, "tick": 15, "warehouse": "warehouse-A"}
+{"adaptationId": 2, "closed": false, "event": "NORM_COMMITTED", "run": "baseline", "schema": 1, "seq": 72, "simTime": 15.5, "warehouse": "warehouse-A"}
+{"adaptationId": 2, "event": "ADAPT_END", "run": "baseline", "schema": 1, "seq": 73, "simTime": 15.5, "warehouse": "warehouse-A"}
+{"event": "ZONE_ENTERED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 74, "simTime": 15.65, "warehouse": "warehouse-A", "zone": 0}
+{"event": "BAY_LEFT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 75, "simTime": 15.7, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 76, "simTime": 16.0, "tick": 16, "warehouse": "warehouse-A"}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 77, "simTime": 17.0, "tick": 17, "warehouse": "warehouse-A"}
+{"event": "ZONE_LEFT", "robotId": 1, "run": "baseline", "schema": 1, "seq": 78, "simTime": 17.5, "warehouse": "warehouse-A", "zone": 0}
+{"event": "TICK", "run": "baseline", "schema": 1, "seq": 79, "simTime": 18.0, "tick": 18, "warehouse": "warehouse-A"}
+{"event": "RELEASE", "robotId": 1, "run": "baseline", "schema": 1, "seq": 80, "simTime": 18.5, "warehouse": "warehouse-A", "zone": 0}
+{"event": "RETURNED", "robotId": 1, "run": "baseline", "schema": 1, "seq": 81, "simTime": 18.5, "taskId": 1, "warehouse": "warehouse-A"}
+{"complete": true, "event": "RUN_END", "run": "baseline", "schema": 1, "seq": 82, "simTime": 18.5, "unsettled": [], "warehouse": "warehouse-A"}

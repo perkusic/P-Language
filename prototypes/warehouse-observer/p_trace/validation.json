@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "model_files_verified": 17,
+  "conversion_tests": 9,
+  "javascript_stub_dom_cases": 5,
+  "real_browser_tested": false,
+  "local_preview_blocked_by_browser_policy": true,
+  "coppelia_playbacks": 5,
+  "schedule_replay_matches_semantic_frames": 26,
+  "null_normalized_only_in_replay_comparison": true,
+  "batch": {
+    "executed_at": "2026-11-30T08:45:13.423048",
+    "coppelia": true,
+    "student_commit": "166f6f28a2f716239ab59ca0b4195ef5b2f8bc57",
+    "runs": [
+      {
+        "case": "normal",
+        "seed": 1,
+        "frames": 73,
+        "playback_exit": 0,
+        "assertion": null,
+        "checker_summary": "bugs:0\nschedules:1\nmax_depth:172\ntime_seconds:0.25\nmemory_max_mb:0"
+      },
+      {
+        "case": "normal-seed2",
+        "seed": 2,
+        "frames": 82,
+        "playback_exit": 0,
+        "assertion": null,
+        "checker_summary": "bugs:0\nschedules:1\nmax_depth:179\ntime_seconds:0.23\nmemory_max_mb:0"
+      },
+      {
+        "case": "normal-seed3",
+        "seed": 3,
+        "frames": 84,
+        "playback_exit": 0,
+        "assertion": null,
+        "checker_summary": "bugs:0\nschedules:1\nmax_depth:204\ntime_seconds:0.24\nmemory_max_mb:0"
+      },
+      {
+        "case": "unsafe",
+        "seed": 1,
+        "frames": 26,
+        "playback_exit": 0,
+        "assertion": "Assertion Failed: PSpec\\Safety.p:43:7 N6 violated: the human entered zone 1 while robots (<1>) are inside",
+        "checker_summary": "bugs:1\nschedules:6\nmax_depth:197\ntime_seconds:0.37\nmemory_max_mb:0"
+      },
+      {
+        "case": "fairness",
+        "seed": 1,
+        "frames": 30,
+        "playback_exit": 0,
+        "assertion": "Assertion Failed: PSpec\\Fairness.p:56:5 F1 (regulation-caused): task 2 was sanctioned after a delay imposed by the regulation: CLOSED (Zone 1 locked under V2, N5)",
+        "checker_summary": "bugs:1\nschedules:1\nmax_depth:83\ntime_seconds:0.34\nmemory_max_mb:0"
+      }
+    ]
+  },
+  "files_sha256": {
+    "examples/fairness/checker-summary.txt": "db7dd71564a68f0de7390948a7fd09332aa98524512bc91e660ad95bd8775911",
+    "examples/fairness/checker.txt": "fd76e55e6a075b86953c51c7021b01c63ec5f1b81dd63101d24de44c8fcd339e",
+    "examples/fairness/index.html": "fca5f3f55b5991c6c8d2b2648a125f94e9f841d4561c5ce2313f9a7c3e25dc94",
+    "examples/fairness/native-end.png": "34dd9e2047ceda0e53069f460f7111a8d2eb7d75118278d1146f0cba8b8986c1",
+    "examples/fairness/native-human.png": "34dd9e2047ceda0e53069f460f7111a8d2eb7d75118278d1146f0cba8b8986c1",
+    "examples/fairness/original.schedule": "7f26db7e7b89e992e91dfd3c1b8f0e3c770cca8a6379bf9b6f1c686dd71b8d5f",
+    "examples/fairness/raw.trace.json": "0f886c9dfb41e805a214226506b6ec335a02709a9c560ce643fcd634bc3c580b",
+    "examples/fairness/timeline.json": "de652838e500cdc1a7d66239337815e414d7e13d20ea12700c9cfdeb31ca43cc",
+    "examples/normal/checker-summary.txt": "a44cd99e5609b4a374fef798270e5303a967d745b588f5bbbadda34030935b67",
+    "examples/normal/checker.txt": "71832607495661b52bd38aa86f61132b4c0f5b28077b347429bd2353f0e9f7a7",
+    "examples/normal/index.html": "e20ed78cfac1d6c80a24b9623279dac963441815c4d81487900643d1c5c48f45",
+    "examples/normal/native-end.png": "2098c4c9a6326974d3c62d1ed8e02f7f4c982a48ba717e712bd93cba8dc469db",
+    "examples/normal/native-human.png": "1407ee0b14a01ff950275c043d75d739121d802644c0fd888ec79eeafd9173ac",
+    "examples/normal/raw.trace.json": "b2b6005e3d5d3959cab545b37b4d42bf66005617b0ea120db8a36ffaa46c730d",
+    "examples/normal/timeline.json": "587b70a1c2fb424b7fcce7097355ed9e49721bdda12856852f4be8b3a52ae4f7",
+    "examples/normal-seed2/checker-summary.txt": "0cbc3db1821cc1aa971a5f931bf0553be7c9becb6f97ef0ddf947389d6aaf822",
+    "examples/normal-seed2/checker.txt": "bac3e20d0265067e42c1b1999cdbb1d63ef9ea04312dbf936beccd83f751e881",
+    "examples/normal-seed2/index.html": "7ad9aa5f9bfc9279003a7ccf7c79d45669333a3d89085a0ea090df8547cce8a6",
+    "examples/normal-seed2/native-end.png": "339cf9c6eab0f917f5e699fc04ca5bbc4bb7300caff127e42a308bbd25e861e7",
+    "examples/normal-seed2/native-human.png": "397c9f642435e3f685a9c9a1f4a59fcc07a43b85205a09c0884baf76d793739c",
+    "examples/normal-seed2/raw.trace.json": "aa207b0fd984828e8045ed141eaab1a0d12238e0ed1c993abef7131f707387dc",
+    "examples/normal-seed2/timeline.json": "a68e2bf3cb6787423e6132b454423824b90b962f2d1648d8c3f0d1ef945ad2ef",
+    "examples/normal-seed3/checker-summary.txt": "58f80dac744b7aa8712232f27461dc5d979f23cde79e43e6f52d83cd9218ce8a",
+    "examples/normal-seed3/checker.txt": "7738fcfe8d22469cb0be8fb8a09562dc79d47c0c63cd9007bf723902d033677b",
+    "examples/normal-seed3/index.html": "0811a514f0d255313d2a9d1530ddd4e38d7bf0394767e2eb094f97ee43ec2147",
+    "examples/normal-seed3/native-end.png": "6fce995303cceb92efaaedd48d7a3ae5234a0597198b8f4ee48063dab0d365c4",
+    "examples/normal-seed3/native-human.png": "3f9930807c7f7a8616cfc98118878b48c02d5b83788cdab9ec74886e8c3502b2",
+    "examples/normal-seed3/raw.trace.json": "8ad280bd6e4c17bb9286c5d69e75c09b216c2006fb8cffda7b30cecf779b8aa6",
+    "examples/normal-seed3/timeline.json": "02abed790e531ac241086b2fbf6ecb1090faecaa5e59ea68ec8b41404811e72c",
+    "examples/unsafe/checker-summary.txt": "717a6e45b6955b3ba4ef7384fa472ba1e9274a7c83f68e963e64ec24f44b6a03",
+    "examples/unsafe/checker.txt": "c5cd4d09635daff461dff19dcf391623deac04144f46b7512579629cabaff5d8",
+    "examples/unsafe/index.html": "4a3dd3fa2cdf9f89beb927756e817291de4341bf80658500adeb103240812741",
+    "examples/unsafe/native-end.png": "2bf4865632cb18b43009e3d2172cf394e4e35b910934e7e34305e03fa502098c",
+    "examples/unsafe/native-human.png": "2bf4865632cb18b43009e3d2172cf394e4e35b910934e7e34305e03fa502098c",
+    "examples/unsafe/original.schedule": "6ebb092848908dad0723a02d1beccd9e4cc8851fe5f3e0fc3f31f4c2676c1200",
+    "examples/unsafe/raw.trace.json": "3784adea3cc6086fa406ac8bf438556207beb48268668f9d5a314f5479fb9119",
+    "examples/unsafe/timeline.json": "58d660d21b6c242f064d2e8b4694569ea3ae1f2607e9ed3510eaf555b1f9c5b7"
+  }
+}

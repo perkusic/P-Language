@@ -1,0 +1,33 @@
+.. Searching for a P project file *.pproj locally in the current folder
+.. No P project file *.pproj found in the current folder: C:\Users\Angel\P-Language\prototypes\warehouse-observer
+.. Checking C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\generated\PChecker\net8.0\WarehouseFleet.dll
+.. Running test cases with prefix 'tcNaiveAdaptation':
+tcNaiveAdaptation
+.. Test case :: tcNaiveAdaptation
+... Checker is using 'random' strategy (seed:1).
+..... Schedule #1
+..... Schedule #2
+..... Schedule #3
+..... Schedule #4
+..... Schedule #5
+..... Schedule #6
+Checker found a bug.
+... Emitting traces:
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet_0_0.txt
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet_0_0.trace.json
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet_0_0.schedule
+... Elapsed 0.31 sec and used 0 GB.
+... Emitting coverage report:
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet.coverage.txt
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet.sci
+... Checking statistics:
+..... Found 1 bug.
+... Scheduling statistics:
+..... Explored 6 schedules
+..... Explored 5 timelines
+..... Found 16.67% buggy schedules.
+..... Number of scheduling points in terminating schedules: 69 (min), 159 (avg), 197 (max).
+..... Writing C:\Users\Angel\P-Language\prototypes\warehouse-observer\artifacts\p-trace-builds\20261130-084250-1a16e924\unsafe\BugFinding\WarehouseFleet_pchecker_summary.txt
+... Elapsed 0.3696278 sec.
+. Done
+~~ [PTool]: Thanks for using P! ~~

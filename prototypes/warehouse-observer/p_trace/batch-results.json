@@ -1,0 +1,47 @@
+{
+  "executed_at": "2026-11-30T08:45:13.423048",
+  "coppelia": true,
+  "student_commit": "166f6f28a2f716239ab59ca0b4195ef5b2f8bc57",
+  "runs": [
+    {
+      "case": "normal",
+      "seed": 1,
+      "frames": 73,
+      "playback_exit": 0,
+      "assertion": null,
+      "checker_summary": "bugs:0\nschedules:1\nmax_depth:172\ntime_seconds:0.25\nmemory_max_mb:0"
+    },
+    {
+      "case": "normal-seed2",
+      "seed": 2,
+      "frames": 82,
+      "playback_exit": 0,
+      "assertion": null,
+      "checker_summary": "bugs:0\nschedules:1\nmax_depth:179\ntime_seconds:0.23\nmemory_max_mb:0"
+    },
+    {
+      "case": "normal-seed3",
+      "seed": 3,
+      "frames": 84,
+      "playback_exit": 0,
+      "assertion": null,
+      "checker_summary": "bugs:0\nschedules:1\nmax_depth:204\ntime_seconds:0.24\nmemory_max_mb:0"
+    },
+    {
+      "case": "unsafe",
+      "seed": 1,
+      "frames": 26,
+      "playback_exit": 0,
+      "assertion": "Assertion Failed: PSpec\\Safety.p:43:7 N6 violated: the human entered zone 1 while robots (<1>) are inside",
+      "checker_summary": "bugs:1\nschedules:6\nmax_depth:197\ntime_seconds:0.37\nmemory_max_mb:0"
+    },
+    {
+      "case": "fairness",
+      "seed": 1,
+      "frames": 30,
+      "playback_exit": 0,
+      "assertion": "Assertion Failed: PSpec\\Fairness.p:56:5 F1 (regulation-caused): task 2 was sanctioned after a delay imposed by the regulation: CLOSED (Zone 1 locked under V2, N5)",
+      "checker_summary": "bugs:1\nschedules:1\nmax_depth:83\ntime_seconds:0.34\nmemory_max_mb:0"
+    }
+  ]
+}

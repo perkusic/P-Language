@@ -1,0 +1,6 @@
+<Project>
+  <ProjectName>WarehouseObserver</ProjectName>
+  <InputFiles><PFile>PSpec/</PFile></InputFiles>
+  <OutputDir>../../target/generated-sources/p</OutputDir>
+  <pobserve-package>warehouse.observer.spec</pobserve-package>
+</Project>

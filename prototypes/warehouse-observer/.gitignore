@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-coppelia/
+.tools/
+observer/target/
+artifacts/*.jsonl
+artifacts/*.json
+artifacts/runs/
+artifacts/
+PGenerated/
+*.zip
